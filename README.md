@@ -20,7 +20,7 @@ Get the newest release from the **[releases page](https://github.com/KK4ODA/aeth
 
 You don't need the `.sig` files, `Aether-DV.app.tar.gz` or `latest.json`: the app's updater uses those.
 
-Releases are marked *pre-release* while the version is 0.x. Aether DV has been bench-tested on an IC-9700 and an ID-52 PLUS on simplex, but not yet through repeaters or with D-RATS stations.
+Releases are marked *pre-release* while the version is 0.x. Aether DV has been tested on the bench and on the air through two D-STAR repeaters with an IC-9700, an ID-52 PLUS and a TM-D750, on DV slow data and Fast Data, but not yet with D-RATS stations.
 
 ### First launch
 
@@ -37,7 +37,7 @@ The app checks this repository for a new version when it starts. When there is o
 ## Getting started
 
 - **[Main README](https://github.com/KK4ODA/aether-dv#readme):** what Aether DV does, with screenshots.
-- **[Setting up radios](https://github.com/KK4ODA/aether-dv/blob/main/docs/bench-tests.md#part-a--preparation-once):** COM ports, radio settings and the configuration file. The app's **Radio Setup** view has settings for each supported radio.
+- **[Setting up radios](https://github.com/KK4ODA/aether-dv/blob/main/docs/bench-tests.md#part-a--preparation-once):** COM ports, radio settings and the configuration file. The app's **Radio Setup** view has settings for each supported radio, and there are example configurations for the [IC-9700](https://github.com/KK4ODA/aether-dv/blob/main/examples/ic9700.toml), [ID-52 PLUS](https://github.com/KK4ODA/aether-dv/blob/main/examples/id52plus.toml) and [TM-D750](https://github.com/KK4ODA/aether-dv/blob/main/examples/tmd750.toml).
 - **Problems or questions:** open an [issue in the main repository](https://github.com/KK4ODA/aether-dv/issues). A support bundle (in the app: **Diagnostics > Write support bundle**) helps a lot.
 
 <!-- tota-support:start -->
