@@ -1,43 +1,43 @@
 {
-  "version": "0.3.27",
-  "notes": "**Receipts through a repeater when a station leaves a long gap between overs.** A station on 0.3.27 works with stations on 0.3.11 to 0.3.26.\n\n- Before it transmits, a station waits for the rest of another station's message for its own gap between overs plus 2.5 s, and at least 6 s. The port shows **Another station is still sending** meanwhile. With the default settings nothing changes. With `piece_gap_ms = 6000` the wait is now 8.5 s, so an answer no longer lands on the sender's next over. On 10 December a TM-D750 set that way, with the IC-9700 on the default, never received the IC-9700's receipts.\n- If you change `piece_gap_ms`, set the same value on every station on the repeater. A station can't know another's gap, so it assumes its own.",
-  "pub_date": "2026-12-10T22:08:20Z",
+  "version": "0.3.28",
+  "notes": "**The Mac app opens without the \"damaged\" error.** A station on 0.3.28 works with stations on 0.3.11 to 0.3.27.\n\n- The macOS app is now ad-hoc signed. Up to 0.3.27 it carried no signature, and macOS on Apple silicon called it \"damaged\" with no way past it but the Terminal. It is still not notarised by Apple, so the first start is refused once: open **System Settings**, then **Privacy & Security**, and click **Open Anyway**. The manual's *Install* section has the steps.\n- Nothing else changed. Windows and Linux builds are the same as 0.3.27.",
+  "pub_date": "2026-12-15T14:18:29Z",
   "platforms": {
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGlIL0hmZGd3eGVRVjMxditvUm1mNVl2Qk5EMDRId0NvdXlCWXNrNzdLMVZlVkYrN05vaWlINVV2OHhoNmZETVVRY3BxYlBVQW5Yb01DdDRVZFk3V3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMTE2CWZpbGU6QWV0aGVyIERWLTAuMy4yNy0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjMuMjcKQXBBTk9lTVBCY011c09PdWtkcStwYk9acitHWkJPSGdYMENTY2x3NWdTQm50OHRmdmNTSkxrOHRjdy9hUjdIS3RzTVBCc0JKZzFRNlJoWGN0N3UxQnc9PQo=",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV-0.3.27-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHBWK3I1YytTS2ZRL2xKcUFzMzFaL056YmZZQ0RCc09BSGVNZmJVbnM5YnpMWFptSnFUZDRCcXFLVUk4djdUTnB4Q2dSbGt1QWFEZTd1clJDeDRxTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzNzcxCWZpbGU6QWV0aGVyIERWLTAuMy4yOC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjMuMjgKYXRuYzBML0VTMVdHcUIzMmFwSzR4bUQ3VHZveCt6SDRUNjVwSHlCQUdGOHRWQ3pkNEphN0x3MEE1V2w2MmJJczRvR0FFQTBBMTZiTXNMTkZQT2lZRGc9PQo=",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV-0.3.28-1.x86_64.rpm"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGtBYzdWTE1hU3UzYituY3Z3MFU5Ky9UNnZHMWVyTVp6VUwwT3hUSGU1M1RYUWxVeXBSVTkyVUJLNXhKUTBaK1lYOHBCVWd2N251cldmOXlsY0Q2RGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMDcyCWZpbGU6QWV0aGVyIERWLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMjcKaGZWRWdRWXBZbHpBRVI2RFNML2ZLbGZtb2s5My9NeHlWYjRPZUxhcHBHSmpZa1FtV2xCYjdRTWltY2pacGJOQjFiVlZXRG4waFZ4MkZQOHVtdi9GRHc9PQo=",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHA3Z2dBOFFwcER4TlFzYWYxNzBSSWZEVTRyWFUvQTh4ZFZ4RGc2S0hCQkNDdTEwcHJUTWM2aDFMeFp6cGl2ekpNNGVjTCszbGlVcHVJVzIzU2ZtSnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzODIxCWZpbGU6QWV0aGVyIERWLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMjgKaVNuanRqUkJjdXNwTTN0dFZEdENzRlFYSUk4dHFQREdFZUF1MjJjQnlQeGlIV1U0TXJkSUxnN0x6Y3BOeGhUaFZKKy9mV0dCWlkwaTIxWmFyQ1h0QkE9PQo=",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGtBYzdWTE1hU3UzYituY3Z3MFU5Ky9UNnZHMWVyTVp6VUwwT3hUSGU1M1RYUWxVeXBSVTkyVUJLNXhKUTBaK1lYOHBCVWd2N251cldmOXlsY0Q2RGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMDcyCWZpbGU6QWV0aGVyIERWLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMjcKaGZWRWdRWXBZbHpBRVI2RFNML2ZLbGZtb2s5My9NeHlWYjRPZUxhcHBHSmpZa1FtV2xCYjdRTWltY2pacGJOQjFiVlZXRG4waFZ4MkZQOHVtdi9GRHc9PQo=",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHA3Z2dBOFFwcER4TlFzYWYxNzBSSWZEVTRyWFUvQTh4ZFZ4RGc2S0hCQkNDdTEwcHJUTWM2aDFMeFp6cGl2ekpNNGVjTCszbGlVcHVJVzIzU2ZtSnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzODIxCWZpbGU6QWV0aGVyIERWLmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMjgKaVNuanRqUkJjdXNwTTN0dFZEdENzRlFYSUk4dHFQREdFZUF1MjJjQnlQeGlIV1U0TXJkSUxnN0x6Y3BOeGhUaFZKKy9mV0dCWlkwaTIxWmFyQ1h0QkE9PQo=",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV.app.tar.gz"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGoyN2IwU3pMVEdVamlaS1JLd3U3RjkvTEdQN3RaT3pRbDJmMUVXejNSOGxzVmZzY2ZRaSs4czkwQ1RsMHdzdHgrK1hObjlaN1ZrOFJnVEY4VVVjRkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMTE2CWZpbGU6QWV0aGVyIERWXzAuMy4yN19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4yNwpzY3JnR09JU1crRXAzZ2FiYW8yQ0pXL0xOUGg0V2ZIU2VZT3k1dmhEL3ZXVUp0NzdtNVhneWtpeGRNOUliRzYrWFRCa0RHdkpZcHRlZ1FjMlhnME9EZz09Cg==",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV_0.3.27_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VG92OUs5NURiZkhCd085ZWdXSE1BKzc5TFI5RDIwSnhkQXFKalE4M3U1OWh3WWdwY3g1a2NuS0pTcmhhVXFBWjh5WnUyTFZwOUNoaGZOdmhxTExSdEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzNzcxCWZpbGU6QWV0aGVyIERWXzAuMy4yOF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4yOAo0YnhWZTVpV0VGL0dwSXJaenNkS3RoekhNaUFxaUNMdXNnaEFnbGFHTVhuQ0dOK0duU0JaZmtJNlBVNWd4cEZCVjJrSlAvZTY5aHJzZzQ3TUZQK21CZz09Cg==",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV_0.3.28_amd64.AppImage"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGoyN2IwU3pMVEdVamlaS1JLd3U3RjkvTEdQN3RaT3pRbDJmMUVXejNSOGxzVmZzY2ZRaSs4czkwQ1RsMHdzdHgrK1hObjlaN1ZrOFJnVEY4VVVjRkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMTE2CWZpbGU6QWV0aGVyIERWXzAuMy4yN19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4yNwpzY3JnR09JU1crRXAzZ2FiYW8yQ0pXL0xOUGg0V2ZIU2VZT3k1dmhEL3ZXVUp0NzdtNVhneWtpeGRNOUliRzYrWFRCa0RHdkpZcHRlZ1FjMlhnME9EZz09Cg==",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV_0.3.27_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VG92OUs5NURiZkhCd085ZWdXSE1BKzc5TFI5RDIwSnhkQXFKalE4M3U1OWh3WWdwY3g1a2NuS0pTcmhhVXFBWjh5WnUyTFZwOUNoaGZOdmhxTExSdEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzNzcxCWZpbGU6QWV0aGVyIERWXzAuMy4yOF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4yOAo0YnhWZTVpV0VGL0dwSXJaenNkS3RoekhNaUFxaUNMdXNnaEFnbGFHTVhuQ0dOK0duU0JaZmtJNlBVNWd4cEZCVjJrSlAvZTY5aHJzZzQ3TUZQK21CZz09Cg==",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV_0.3.28_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGpCY2l1RCtaZjBhYmRZeFBpSy9RbmlMOGRXK0cxTFVMQ2dodDhYTkpDSFJKVU4wWWtud05sMGJxUnlOZ2JmbXFhc3U4MDVFVHZ0ZFZ1dmtqMytCWHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwMTE2CWZpbGU6QWV0aGVyIERWXzAuMy4yN19hbWQ2NC5kZWIJdmVyc2lvbjowLjMuMjcKY3RFYU92VmJ1Zm9vTUZmYTZ2Z1UxNWlSd2VoTSs4OWxNcS9wYlZsWjNXb2FPRDdLaG1sOU1JbVlMR3cwTk91YmFnM3haVEFsV3dvZGE4VzJhdlNNQXc9PQo=",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV_0.3.27_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHRXMzEwWHB1STkwcDBxVTVNUEpwRzBKS1FhWDVhVkVkZjFNbmh3dGdqRERrZDFVQWdiUVVQcnl6a2ExR0wrUllCb1BTQzRXMnlPZ3lROTlmKytRNmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzNzcxCWZpbGU6QWV0aGVyIERWXzAuMy4yOF9hbWQ2NC5kZWIJdmVyc2lvbjowLjMuMjgKUG4wTWlEMldUR1I5elVZWWpnT29Jem80dDB1cnZoUE1RNHhOeHEwaG9tNTBHckV4ZmVsT1lyNU1neTUwNVh1L3V0ZWY4UndDVENDOC9zdFE0WEFjQ3c9PQo=",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV_0.3.28_amd64.deb"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHB4c2RzSHhtRlE0eW5SSGQ4QjBvMjZOZWwwOHpWTGRwQmdxSllTNzhuZTZhZnFhb2tDVEg1a1VDRXRVK05tUkhPY0lhaDFzU2hRNnRLT1MvekdEa0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNDIwCWZpbGU6QWV0aGVyIERWXzAuMy4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI3CjcrOU9rSHcxVkFCU2RvU2o1K0cxUTJiMGJ6L041R2E5bU9UMDJHYU16VW93SFFxQ1EwNi9NU2tnaWRyK0RqSnI4Q1ZaU0YzaDFHeDVYbk5iaERvQkJnPT0K",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV_0.3.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHVjckZFbXpWbjRVbEdiNk1PeWFSVko3dmFOenZadjZXTmFzS3lYdDJTTldBWnFCaU9ER0lOVy9PSGFKWGtTcSt0ZlFERDVCNDNRNUNLMEsrUXBmTXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MjUxCWZpbGU6QWV0aGVyIERWXzAuMy4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI4Cm5TRHExOWFhWmdMMU5ROHdNOU0wYzNVSGl2MFNyeXdkWEVZSHJDcWhsWmY4ZWFxbmhXcVdEWmVxeXlIQitPRlhBTHRKOERudHdId21HTTVXZ3dLSkNRPT0K",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV_0.3.28_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHB4c2RzSHhtRlE0eW5SSGQ4QjBvMjZOZWwwOHpWTGRwQmdxSllTNzhuZTZhZnFhb2tDVEg1a1VDRXRVK05tUkhPY0lhaDFzU2hRNnRLT1MvekdEa0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNDIwCWZpbGU6QWV0aGVyIERWXzAuMy4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI3CjcrOU9rSHcxVkFCU2RvU2o1K0cxUTJiMGJ6L041R2E5bU9UMDJHYU16VW93SFFxQ1EwNi9NU2tnaWRyK0RqSnI4Q1ZaU0YzaDFHeDVYbk5iaERvQkJnPT0K",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV_0.3.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VHVjckZFbXpWbjRVbEdiNk1PeWFSVko3dmFOenZadjZXTmFzS3lYdDJTTldBWnFCaU9ER0lOVy9PSGFKWGtTcSt0ZlFERDVCNDNRNUNLMEsrUXBmTXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MjUxCWZpbGU6QWV0aGVyIERWXzAuMy4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI4Cm5TRHExOWFhWmdMMU5ROHdNOU0wYzNVSGl2MFNyeXdkWEVZSHJDcWhsWmY4ZWFxbmhXcVdEWmVxeXlIQitPRlhBTHRKOERudHdId21HTTVXZ3dLSkNRPT0K",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV_0.3.28_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VGdmbEo2Qjg4YURaNjhkTkNyYmE4TUNjRUk5VXVOTEtBalVUOWc0ajVINm54Y2VVTk5hYVVVMkxXQkJ1U3V5S1kzcjJ3N1FGNkxZS3ZBM1lQYmFZeGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQwNDIwCWZpbGU6QWV0aGVyIERWXzAuMy4yN194NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjI3ClJ6QnR1N2x4dEFSa1pPUnh1dmVVZjMyczlyMVltQUlHL1F3S2hTNG90bkNkYnRyQnFtbnV0MXlyd3BNWUhiVXBpNU5ZT3FkY05HQWpwRGY4WDBJTkRRPT0K",
-      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.27/Aether-DV_0.3.27_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRakhiRDZHTjA1VG5EU2xOTFhJL204VmFNaS9hRGliMUFjZEpUbXlOSngxSGxSaE5LTkkzdmFKMGpnZ1ZNUGlTcmpQZjNaL2g5YlE5NndEREhjeXRSdnRyNUMvNDI3ekFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ0MjUxCWZpbGU6QWV0aGVyIERWXzAuMy4yOF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4zLjI4CnQzcHp1VDZyVFFSaFNoTHlVQm85MU92RURQRzlKaFU1SU4yNjNNV3MzR2RWUTB2ZEFrck1vNE9GbXB2cUF5TnIxU1YvR213YWdJMzkxeDV1VkVpN0N3PT0K",
+      "url": "https://github.com/KK4ODA/aether-dv-releases/releases/download/v0.3.28/Aether-DV_0.3.28_x64_en-US.msi"
     }
   }
 }
